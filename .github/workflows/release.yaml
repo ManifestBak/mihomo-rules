@@ -1,0 +1,56 @@
+name: Release
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 上游没更新也重新生成
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 0 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Test
+        run: go test ./...
+
+      - name: Build rule sets
+        id: build
+        run: go run . -out rule-set
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # push 到 main 时代码可能变了，总是重新生成
+          NO_SKIP: ${{ github.event_name == 'push' || inputs.force }}
+
+      - name: Publish geosite
+        if: steps.build.outputs.geosite == 'true'
+        run: .github/release-rule-set.sh geosite "${{ steps.build.outputs.geosite_tag }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish geoip
+        if: steps.build.outputs.geoip == 'true'
+        run: .github/release-rule-set.sh geoip "${{ steps.build.outputs.geoip_tag }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
