@@ -1,0 +1,14 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: drweb
++.drweb-av.de
++.drweb-av.es
++.drweb-av.it
++.drweb-av.pl
++.drweb.by
++.drweb.cn
++.drweb.co.jp
++.drweb.com
++.drweb.fr
++.drweb.kz
++.drweb.ru
++.drweb.uz

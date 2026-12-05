@@ -1,0 +1,8 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: archlinux
++.archlinux.de
++.archlinux.org
++.archlinux.page
++.archlinuxarm.org
++.archlinuxcn.org
++.pkgbuild.com

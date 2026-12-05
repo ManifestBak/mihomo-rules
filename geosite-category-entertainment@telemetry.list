@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: category-entertainment@telemetry
++.insights-collector.gog.com
++.log-upload-os.hoyoverse.com
+disney.my.sentry.io
+sentry.ppy.sh

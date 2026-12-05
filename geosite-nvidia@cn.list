@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: nvidia@cn
++.geforce.cn
++.gputechconf.cn
++.nvidia.cn
+cn.download.nvidia.com

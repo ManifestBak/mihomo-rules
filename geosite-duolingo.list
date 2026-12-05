@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: duolingo
++.ads-api.duolingo.com
++.analytics.vpc.duolingo.com
++.duolingo.cn
++.duolingo.com
++.metrics.duolingo.com

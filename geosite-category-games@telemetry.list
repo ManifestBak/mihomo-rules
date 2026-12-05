@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: category-games@telemetry
++.insights-collector.gog.com
++.log-upload-os.hoyoverse.com
++.log-upload.mihoyo.com
+sentry.ppy.sh

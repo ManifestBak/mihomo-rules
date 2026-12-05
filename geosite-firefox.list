@@ -1,0 +1,10 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: firefox
++.extendfirefox.com
++.firefox-portal-detection.com
++.firefox.com
++.firefox.hu
++.firefoxtweetmachine.com
++.firefoxusercontent.com
+mozilla-ohttp.fastly-edge.com
+mozilla.map.fastly.net

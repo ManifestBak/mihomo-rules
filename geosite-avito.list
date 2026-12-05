@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: avito
++.avito.com
++.avito.ru
++.avito.st
++.avito.tech
+stats.avito.ru

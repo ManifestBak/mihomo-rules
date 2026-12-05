@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: anaconda
++.anaconda.cloud
++.anaconda.com
++.anaconda.org
++.conda.io

@@ -1,0 +1,9 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: microsoft@ads
++.bingads.com
++.browser.events.data.msn.cn
++.browser.events.data.msn.com
++.clarity.ms
++.microsoftads.com
++.msads.net
++.nelreports.net

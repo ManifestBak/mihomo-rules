@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: category-urlshortner
++.bit.ly
++.bitly.com
++.bitly.is
++.shorturl.at
++.tinyurl.com

@@ -1,0 +1,4 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: mihoyo@ads
++.log-upload-os.hoyoverse.com
++.log-upload.mihoyo.com

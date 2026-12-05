@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: zb
++.zb.app
++.zb.com
++.zb.io
++.zb.live

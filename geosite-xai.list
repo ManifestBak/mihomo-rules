@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: xai
++.grok.com
++.grok.x.com
++.grokbot.com
++.grokipedia.com
++.x.ai

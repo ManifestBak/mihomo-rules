@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: imdb
++.boxofficemojo.com
++.imdb
++.imdb.com
++.imdb.to
++.media-imdb.com

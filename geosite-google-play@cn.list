@@ -1,0 +1,5 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: google-play@cn
+# skipped regexp: ^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
+# skipped regexp: ^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
+redirector.c.play.google.com

@@ -1,0 +1,10 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: gateio
++.gate.com
++.gate.io
++.gate.tv
++.gateapi.io
++.gatedata.org
++.gateimg.com
++.gateio.live
++.gateio.services

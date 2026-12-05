@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: meta@ads
++.analytics.facebook.com
++.facebookads.com
++.graph-fallback.instagram.com
++.graph.instagram.com
++.pixel.facebook.com

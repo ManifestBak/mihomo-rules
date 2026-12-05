@@ -1,0 +1,14 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: reddit
++.redd.it
++.reddit.app.link
++.reddit.com
++.reddit.map.fastly.net
++.redditblog.com
++.reddithelp.com
++.redditinc.com
++.redditmail.com
++.redditmedia.com
++.redditspace.com
++.redditstatic.com
++.redditstatus.com

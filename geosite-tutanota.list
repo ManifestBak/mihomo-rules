@@ -1,0 +1,8 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: tutanota
++.keemail.me
++.tuta.com
++.tuta.io
++.tutamail.com
++.tutanota.com
++.tutanota.de

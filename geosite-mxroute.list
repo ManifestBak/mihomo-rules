@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: mxroute
++.mxlogin.com
++.mxroute.com
++.mxroutedocs.com
++.mxroutehelp.com
++.mxrouting.net

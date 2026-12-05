@@ -1,0 +1,5 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: yahoo@ads
++.ads.yahoo.com
++.gemini.yahoo.com
++.ysm.yahoo.com

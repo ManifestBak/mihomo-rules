@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: microsoft-dev@cn
++.microsoftreactor.cn
++.microsoftreactor.com.cn
++.reactorms.com.cn
+download.visualstudio.microsoft.com
+vscode.download.prss.microsoft.com

@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: lastfm
++.last.fm
+lastfm-img.freetls.fastly.net
+lastfm.freetls.fastly.net
+ws.audioscrobbler.com

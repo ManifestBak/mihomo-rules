@@ -1,0 +1,16 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: brightcove
++.bcove.video
++.bcovlive.io
++.bcvp0rtal.com
++.boltdns.net
++.brightcove.com
++.brightcove.net
++.brightcove.services
++.brightcovecdn.com
++.videojs.com
++.zencdn.net
++.zencoder.com
+bcovlive-a.akamaihd.net
+bcsecure01-a.akamaihd.net
+brightcove.imgix.net

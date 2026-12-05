@@ -1,0 +1,18 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: category-proxy-tunnels
++.equinox.io
++.ngrok-agent.com
++.ngrok-free.app
++.ngrok-free.dev
++.ngrok-free.pizza
++.ngrok.app
++.ngrok.com
++.ngrok.dev
++.ngrok.io
++.ngrok.pizza
++.ngrok.pro
++.pinggy.io
++.pinggy.link
++.tailscale.com
++.tailscale.io
++.ts.net

@@ -1,0 +1,5 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: icloudprivaterelay
++.mask-api.icloud.com
++.mask-h2.icloud.com
++.mask.icloud.com

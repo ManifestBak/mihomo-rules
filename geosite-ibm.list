@@ -1,0 +1,22 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: ibm
++.appdomain.cloud
++.bluemix.com
++.bluemix.net
++.consul.io
++.hashicorp.com
++.ibm
++.ibm.com
++.ibm.eu
++.ibm.net
++.ibm.us
++.nomadproject.io
++.packer.io
++.s-bluemix.net
++.s81c.com
++.terraform.io
++.vagrantcloud.com
++.vagrantup.com
++.vaultproject.io
++.weather
++.weatherchannel

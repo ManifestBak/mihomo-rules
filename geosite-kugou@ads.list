@@ -1,0 +1,5 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: kugou@ads
++.ads.service.kugou.com
++.adserviceretry.kglink.cn
++.adserviceretry.kugou.com

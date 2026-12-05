@@ -1,0 +1,10 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: hashicorp
++.consul.io
++.hashicorp.com
++.nomadproject.io
++.packer.io
++.terraform.io
++.vagrantcloud.com
++.vagrantup.com
++.vaultproject.io

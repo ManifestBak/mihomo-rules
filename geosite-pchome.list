@@ -1,0 +1,15 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: pchome
++.ecimg.tw
++.pchome.com.tw
++.pchomeec.tw
++.pchomeonline.com.tw
++.pchomepay.com.tw
++.pcloud.tw
++.pcstore.com.tw
++.piapp.com.tw
++.rakuya.com.tw
++.tagapie.com.tw
++.toget.com.tw
+ecapi-pchome.cdn.hinet.net
+pchomeonline.com.tw

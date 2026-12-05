@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612042204
+# category: ximalaya
++.adbehavior.ximalaya.com
++.adse.wsa.ximalaya.com
++.adse.ximalaya.com
++.ximalaya.com
++.xmcdn.com
