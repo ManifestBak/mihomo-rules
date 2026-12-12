@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: readthedocs
++.readthedocs-hosted.com
++.readthedocs.com
++.readthedocs.io
++.readthedocs.org

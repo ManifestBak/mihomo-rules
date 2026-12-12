@@ -1,0 +1,8 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: canva
++.affinity-beta.s3.amazonaws.com
++.affinity-lessons.s3.amazonaws.com
++.affinity.api.serifservices.com
++.affinity.studio
++.canva.com
++.canvastatus.com

@@ -1,0 +1,9 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: embl
++.ebi.ac.uk
++.embl-hamburg.de
++.embl.de
++.embl.fr
++.embl.it
++.embl.org
++.emblstatic.net

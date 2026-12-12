@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: plex
++.plex.com
++.plex.services
++.plex.tv
++.plexapp.com

@@ -1,0 +1,3 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: category-cdn-cn@telemetry
++.cloudflareinsights-cn.com

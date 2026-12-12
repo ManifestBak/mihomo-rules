@@ -1,0 +1,5 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: dailymotion
++.dailymotion.com
++.dm-event.net
++.dmcdn.net

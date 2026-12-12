@@ -1,0 +1,8 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: amp
++.amp.dev
++.ampproject.com
++.ampproject.net
++.ampproject.org
+amp.akamaized.net
+cdn.ampproject.org

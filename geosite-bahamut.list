@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: bahamut
++.bahamut.akamaized.net
++.bahamut.com.tw
++.gamer.com.tw
+gamer-cds.cdn.hinet.net
+gamer2-cds.cdn.hinet.net

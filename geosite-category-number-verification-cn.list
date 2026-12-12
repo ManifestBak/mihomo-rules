@@ -1,0 +1,9 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: category-number-verification-cn
+# skipped regexp: ^nis.+\.10010\.com$
++.cmpassport.com
+enrichgw.10010.com
+hap.10010.com
+hs.wosms.cn
+id6.me
+opencloud.wostore.cn

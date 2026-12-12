@@ -1,0 +1,14 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: canonical
++.canonical.com
++.launchpad.net
++.launchpadcontent.net
++.launchpadlibrarian.com
++.launchpadlibrarian.net
++.launchpadlibrarian.org
++.snapcraft.io
++.snapstore.io
++.ubuntu-touch.io
++.ubuntu.com
++.ubuntu.net
++.ubuntuforums.org

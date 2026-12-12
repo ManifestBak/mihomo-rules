@@ -1,0 +1,11 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: theguardian
++.dev-guardianapis.com
++.dev-theguardian.com
++.gu-web.net
++.guardianapis.com
++.guardianapps.co.uk
++.guim.co.uk
++.guimcode.co.uk
++.theguardian.com
++.theguardiandns.com

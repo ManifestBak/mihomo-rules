@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: sber@telemetry
++.clickstream.sberbank.ru
+error-tracking.megamarket.tech
+metrics.21-school.ru
+sentry.sberauto.com
+tracing-http.megamarket.tech

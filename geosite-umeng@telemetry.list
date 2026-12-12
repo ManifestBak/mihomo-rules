@@ -1,0 +1,11 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: umeng@telemetry
++.alog.umeng.com
++.alog.umengcloud.com
++.alogs.umeng.com
++.alogus.umeng.com
++.cnlogs.umeng.com
++.cnlogs.umengcloud.com
++.plbslog.umeng.com
++.ulogs.umeng.com
++.ulogs.umengcloud.com

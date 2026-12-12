@@ -1,0 +1,12 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: qiniu
++.qbox.me
++.qiniu.com
++.qiniucdn.com
++.qiniudn.com
++.qiniudns.com
++.qiniup.com
++.qnsdk.com
++.qnssl.com
++.staticfile.net
++.staticfile.org

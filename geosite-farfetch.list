@@ -1,0 +1,10 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: farfetch
++.farfetch-apps.com
++.farfetch-contents.com
++.farfetch.cn
++.farfetch.com
++.farfetch.com.cn
++.farfetch.net
++.farfetch.net.cn
++.fflnk.net

@@ -1,0 +1,10 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: stripe
++.link.com
++.stripe-terminal-local-reader.net
++.stripe.com
++.stripe.dev
++.stripe.events
++.stripe.global
++.stripe.network
++.stripecdn.com

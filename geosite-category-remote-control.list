@@ -1,0 +1,10 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: category-remote-control
++.anydesk.com
++.nomachine.com
++.rustdesk.com
++.teamviewer.cn
++.teamviewer.com
++.teamviewer.us
+client-teamviewer-com.trafficmanager.net
+teamviewer.com.cdn.cloudflare.net

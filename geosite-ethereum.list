@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: ethereum
++.devcon.org
++.ethereum.foundation
++.ethereum.org
++.etherscan.io

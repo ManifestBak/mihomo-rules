@@ -1,0 +1,9 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: douyu
++.douyu.com
++.douyu.tv
++.douyucdn.cn
++.douyucdn2.cn
++.douyuscdn.com
++.douyutv.com
++.edgesrv.com

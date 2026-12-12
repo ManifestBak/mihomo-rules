@@ -1,0 +1,9 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: pingcap
++.asktug.com
++.pingcap.cn
++.pingcap.com
++.tidb.ai
++.tidb.net
++.tidbcloud.com
++.tikv.org

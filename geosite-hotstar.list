@@ -1,0 +1,8 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: hotstar
+# skipped regexp: ^hses[1-7]?\.akamaized\.net$
++.hotstar-cdn.net
++.hotstar-labs.com
++.hotstar.com
++.hotstarext.com
++.hsprepack.akamaized.net

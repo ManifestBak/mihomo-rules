@@ -1,0 +1,10 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: shopify
++.myshopify.com
++.shop.app
++.shopify.com
++.shopify.dev
++.shopifycdn.com
++.shopifycloud.com
++.shopifystatus.com
++.shopifysvc.com

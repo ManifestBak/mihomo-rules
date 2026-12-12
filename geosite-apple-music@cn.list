@@ -1,0 +1,9 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: apple-music@cn
+amp-api-edge.music.apple.com
+amp-api.music.apple.com
+js-cdn.music.apple.com
+music.apple.com
+musicstatus.music.apple.com
+play.music.apple.com
+speedysub.music.apple.com

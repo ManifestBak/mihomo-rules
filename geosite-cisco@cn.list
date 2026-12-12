@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: cisco@cn
++.cisco.cn
++.cisco.com.cn
++.network-auth.cn
++.webex.com.cn

@@ -1,0 +1,10 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: kuaishou@ads
++.adbkwai.com
++.adkwai.com
++.adukwai.com
++.e.kuaishou.cn
++.e.kuaishou.com
+apilog-web.acfun.cn
+log-sdk.gifshow.com
+wlog.kuaishou.com

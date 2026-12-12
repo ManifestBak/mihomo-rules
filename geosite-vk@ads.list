@@ -1,0 +1,17 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: vk@ads
++.adv.vk.com
++.analytics.vk.com
++.ms.vk.com
++.ms.vk.ru
++.target.vk.ru
++.vk-analytics.ru
+adblogger.vk.com
+adblogger.vk.ru
+ads.vk.com
+ads.vk.ru
+adv.vk.ru
+advk.vk.ru
+analytics.vk.ru
+stats.vk-portal.net
+target.vk.com

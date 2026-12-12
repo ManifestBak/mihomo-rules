@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: buypass
++.buypass-ssl.com
++.buypass.com
++.buypass.no
++.buypass.se
++.minid.no

@@ -1,0 +1,8 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: sci-hub
++.sci-hub.ee
++.sci-hub.it.nf
++.sci-hub.mksa.top
++.sci-hub.se
++.sci-hub.st
++.sci.hubg.org

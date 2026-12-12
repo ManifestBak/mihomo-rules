@@ -1,0 +1,10 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: limelight
++.delvenetworks.com
++.limelight.com
++.lldns.net
++.llnw-trials.com
++.llnw.com
++.llnw.net
++.llnwd.net
++.llnwi.net

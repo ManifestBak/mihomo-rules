@@ -1,0 +1,9 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: google-trust-services@cn
+c.pki.goog
+crl.pki.goog
+crls.pki.goog
+i.pki.goog
+o.pki.goog
+ocsp.pki.goog
+pki-goog.l.google.com

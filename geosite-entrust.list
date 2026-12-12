@@ -1,0 +1,12 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: entrust
++.affirmtrust.com
++.atos.net
++.certificat2.com
++.entrust.cn
++.entrust.com
++.entrust.net
++.entrustdatacard.com
++.myatos.net
++.trendmicro.com
+www.entrust.cn

@@ -1,0 +1,8 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: zhihu
++.crash2.zhihu.com
++.laiyagushi.com
++.vzuu.com
++.zhihu-web-analytics.zhihu.com
++.zhihu.com
++.zhimg.com

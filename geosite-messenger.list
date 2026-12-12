@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: messenger
++.fbmessenger.com
++.m.me
++.messenger.com
++.nbabot.net

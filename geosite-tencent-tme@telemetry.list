@@ -1,0 +1,5 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: tencent-tme@telemetry
++.monitor.music.qq.com
++.report.tencentmusic.com
++.stat.y.qq.com

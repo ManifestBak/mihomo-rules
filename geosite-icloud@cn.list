@@ -1,0 +1,9 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: icloud@cn
++.apple-icloud.cn
++.appleicloud.cn
++.icloud-apple.cn
++.icloud-content.com.cn
++.icloud.com.cn
++.icloud.net.cn
++.icloudapple.cn

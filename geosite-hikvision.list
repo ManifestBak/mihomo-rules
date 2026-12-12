@@ -1,0 +1,10 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: hikvision
++.eziot.com
++.ezviz.com
++.hik-cloud.com
++.hik-express.com
++.hikiot.com
++.hikmall.com
++.hikvision.com
++.ys7.com

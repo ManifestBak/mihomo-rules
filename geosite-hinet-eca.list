@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: hinet-eca
++.eca.hinet.net
++.gtlsca.nat.gov.tw
++.pki.hinet.net
++.publicca.hinet.net
++.tls.hinet.net

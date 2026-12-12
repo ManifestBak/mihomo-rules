@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: cursor
++.cursor-cdn.com
++.cursor.com
++.cursor.sh
++.cursorapi.com
++.cursorvm.com

@@ -1,0 +1,18 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: tencent-dev
++.badjs.weixinbridge.com
++.cnb.cool
++.cnb.space
++.coding.me
++.coding.net
++.openmidas.com
++.qq.design
++.qqgamedesign.com
++.tencent-cloud.cn
++.tencent-cloud.com
++.tencent.design
++.tencentcloud.com
++.tjstats.com
++.wegamedeveloper.com
++.weixinbridge.com
++.weui.io

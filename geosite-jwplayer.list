@@ -1,0 +1,8 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: jwplayer
++.jwpcdn.com
++.jwplatform.com
++.jwplayer.com
++.jwpltx.com
++.jwpsrv.com
++.longtailvideo.com

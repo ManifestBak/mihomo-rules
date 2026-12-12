@@ -1,0 +1,13 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: ngrok
++.equinox.io
++.ngrok-agent.com
++.ngrok-free.app
++.ngrok-free.dev
++.ngrok-free.pizza
++.ngrok.app
++.ngrok.com
++.ngrok.dev
++.ngrok.io
++.ngrok.pizza
++.ngrok.pro

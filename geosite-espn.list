@@ -1,0 +1,13 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: espn
++.dtci.co
++.dtci.technology
++.espn.co.uk
++.espn.com
++.espn.net
++.espncdn.com
++.espnqa.com
++.watchespn.com
+espn.api.edge.bamgrid.com
+espn.hb.omtrdc.net
+espndotcom.tt.omtrdc.net

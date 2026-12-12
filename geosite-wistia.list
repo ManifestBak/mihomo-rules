@@ -1,0 +1,5 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612112204
+# category: wistia
++.embedwistia-a.akamaihd.net
++.wistia.com
++.wistia.net
