@@ -1,0 +1,4 @@
+# source: Loyalsoldier/v2ray-rules-dat@202612252203
+# category: jetbrains@cn
++.cdn.jetbrains.com
++.jetbrains.com.cn
