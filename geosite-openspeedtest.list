@@ -1,0 +1,6 @@
+# source: Loyalsoldier/v2ray-rules-dat@202701012203
+# category: openspeedtest
++.open.cachefly.net
++.openspeedtest.com
++.openspeedtest.in
++.openspeedtest.org

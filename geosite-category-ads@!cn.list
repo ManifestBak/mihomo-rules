@@ -1,0 +1,7 @@
+# source: Loyalsoldier/v2ray-rules-dat@202701012203
+# category: category-ads@!cn
++.ads-api.tiktok.com
++.ads-sg.tiktok.com
++.ads.tiktok.com
++.dt.dbankcloud.ru
++.htrace.wetvinfo.com
